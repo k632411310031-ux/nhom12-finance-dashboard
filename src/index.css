@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .glass-card {
+    background: rgba(255, 255, 255, 0.04);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: none;
+    border-radius: 24px;
+  }
+  .neon-text-purple {
+    color: #a855f7;
+    text-shadow: 0 0 12px rgba(168, 85, 247, 0.4);
+  }
+  .neon-text-cyan {
+    color: #22d3ee;
+    text-shadow: 0 0 12px rgba(34, 211, 238, 0.4);
+  }
+  .neon-border-cyan {
+    border-color: #22d3ee;
+    box-shadow: 0 0 15px rgba(34, 211, 238, 0.2);
+  }
+}
+
+body {
+  background: #0B0D14;
+  color: #f8fafc;
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* Tùy chỉnh thanh cuộn cho tối giản quý phái */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #020617;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
